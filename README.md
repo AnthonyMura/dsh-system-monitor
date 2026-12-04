@@ -11,6 +11,8 @@ Renders CPU load, RAM, and per-GPU VRAM / temperature / utilization / power in a
 
 The GPU that drives your displays gets a green `DISPLAY` badge.
 
+![System Monitor panel](assets/panel.png)
+
 ## Install
 
 Requires DSH >= 0.2.0.
